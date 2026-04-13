@@ -1,0 +1,28 @@
+# Ignore model files
+models/
+*.pt
+*.pth
+*.h5
+*.onnx
+*.bin
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+myenv/
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+third_party/
+
+osc_monitor.py
+
+validate_dataset.py
